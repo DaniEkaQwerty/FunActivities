@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Belajar JS Advanced</title>
+  </head>
+  <body>
+    <h1>Form Data Asuransi</h1>
+
+    <form id="satu">
+      <div>
+        <label for="tgl-lahir">Tanggal lahir</label>
+        <input type="date" id="tgl-lahir" required />
+      </div>
+      <div>
+        <label for="penghasilan">Penghasilan</label>
+        <input type="number" min="10000" id="penghasilan" required />
+      </div>
+      <button type="submit">Lanjut</button>
+    </form>
+
+    <form id="as" style="display: block;">
+      <label for="asuransi">Pilih Asuransi</label>
+      <select id="asuransi1" required>
+        <option value="5 Tahun">5 Tahun</option>
+        <option value="10 Tahun">10 Tahun</option>
+        <option value="15 Tahun">15 Tahun</option>
+      </select>
+      <select id="asuransi2" required>
+        <option value="5 Tahun">5 Tahun</option>
+        <option value="10 Tahun">10 Tahun</option>
+      </select>
+    </form>
+    <button type="submit" style="display: none;">Tampilkan Hasil</button>
+    <p id="hasil"></p>
+    <script src="script.js"></script>
+  </body>
+</html>

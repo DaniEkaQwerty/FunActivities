@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+
+    <button id="b" style="background-color: aqua">Click here</button>
+
+    <style>
+      .active {
+        background-color: tomato; /* warna setelah diklik */
+        color: white; /* biar teksnya kontras */
+      }
+
+      .body{
+        background-color: beige;
+      }
+    </style>
+
+    <script>
+      const btn = document.querySelector("#b"); // id harus sama
+      console.log(btn);
+
+      btn.addEventListener("click", () => {
+        btn.classList.toggle("active"); // toggle class
+      });
+    </script>
+  </body>
+</html>

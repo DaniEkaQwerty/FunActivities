@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital clock</title>
+</head>
+
+<body>
+
+    <div id="clock">
+        <script>
+            setInterval(() => {
+                let date = new Date()
+                let clock = document.getElementById("clock")
+                clock.innerHTML =
+                    date.getHours() + ":" +
+                    date.getMinutes() + ":" +
+                    date.getSeconds()
+            });
+        </script>
+    </div>
+
+    <div class="Text">
+        <p>hahaha</p>
+    </div>
+
+</body>
+
+<style>
+    #clock {
+        margin: auto;
+        padding: 100px;
+        display: flex;
+        border-style: groove;
+        border-color: rgb(0, 76, 255);
+        justify-items: center;
+        width: 70px;
+        height: 50px;
+        background-color: rgb(199, 199, 255);
+    }
+
+    p {
+        display: flex;
+        justify-content: center;
+        border-color: aqua;
+
+        background-color: antiquewhite;
+    }
+
+    .Text {
+        background-color: yellow;
+    }
+</style>
+
+</html>

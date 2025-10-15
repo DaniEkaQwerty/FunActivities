@@ -1,0 +1,6 @@
+#clock{
+    display: flex;
+    border-style: groove;
+    border-color: aquamarine;
+    justify-content: center;
+}
