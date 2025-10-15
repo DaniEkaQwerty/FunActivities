@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Asuransi</title>
+  </head>
+  <body>
+    <div>
+      <h1>Form Data Asuransi</h1>
+    </div>
+
+    <form id="form-utama">
+      <label>max 35 tahun</label>
+      <div>
+        <label for="tgl-lahir">Tanggal lahir</label>
+        <input type="date" id="tgl-lahir" required />
+      </div>
+      <div>
+        <label for="penghasilan">Penghasilan</label>
+        <input type="number" min="7000000" id="penghasilan" required />
+      </div>
+      <button type="submit">Lanjut</button>
+    </form>
+
+    <div id="pilihan-asuransi" style="display: none">
+      <label for="asuransi">Pilih Asuransi</label>
+      <select id="asuransi1" style="display: none">
+        <option value="5 Tahun">5 Tahun</option>
+        <option value="10 Tahun">10 Tahun</option>
+        <option value="15 Tahun">15 Tahun</option>
+      </select>
+      <select id="asuransi2" style="display: none">
+        <option value="5 Tahun">5 Tahun</option>
+        <option value="10 Tahun">10 Tahun</option>
+      </select>
+      <button id="btn-hasil">Tampilkan Hasil</button>
+    </div>
+
+    <p id="hasil" style="border: 5px"></p>
+
+    <script src="script1.js"></script>
+  </body>
+</html>
